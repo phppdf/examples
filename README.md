@@ -14,7 +14,7 @@ can see the result of every API immediately.
 ## Installation
 
 ```bash
-composer install
+docker run -t --rm -v ./:/app ghcr.io/phppdf/docker-image-php-cli:dev composer install
 ```
 
 ## Running the examples
