@@ -1,0 +1,27 @@
+{
+    "name": "phppdf/examples",
+    "description": "",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "PhpPdf\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "files": [
+            "src/setup-environment.php"
+        ],
+        "psr-4": {
+            "PhpPdf\\": [
+                "tests/unit/"
+            ]
+        }
+    },
+    "require": {
+        "php": ">=8.4",
+        "phppdf/phppdf": "@dev"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
