@@ -1,24 +1,16 @@
 {
     "name": "phppdf/examples",
-    "description": "",
+    "description": "Runnable examples for phppdf/phppdf and its sublibraries",
     "license": "MIT",
+    "type": "project",
     "autoload": {
-        "psr-4": {
-            "PhpPdf\\": "src/"
-        }
-    },
-    "autoload-dev": {
         "files": [
             "src/setup-environment.php"
-        ],
-        "psr-4": {
-            "PhpPdf\\": [
-                "tests/unit/"
-            ]
-        }
+        ]
     },
     "require": {
         "php": ">=8.4",
+        "phppdf/html-converter": "@dev",
         "phppdf/phppdf": "@dev"
     },
     "config": {
