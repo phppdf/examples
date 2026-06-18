@@ -11,7 +11,9 @@
     "require": {
         "php": ">=8.4",
         "phppdf/html-converter": "@dev",
-        "phppdf/phppdf": "@dev"
+        "phppdf/markdown-converter": "@dev",
+        "phppdf/phppdf": "@dev",
+        "phppdf/tex-hyphenation": "@dev"
     },
     "config": {
         "sort-packages": true

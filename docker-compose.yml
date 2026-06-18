@@ -3,7 +3,7 @@ services:
     image: ghcr.io/phppdf/docker-image-php-apache:dev
     build:
       context: .
-      dockerfile: ../examples/.docker/webserver/Dockerfile
+      dockerfile: .docker/webserver/Dockerfile
     container_name: phppdf-examples
     user: app
     volumes:
